@@ -1,0 +1,18 @@
+[package]
+name = "sans-veille"
+version = "0.2.0"
+edition = "2021"
+authors = ["masira"]
+description = "Empêche l'écran et le PC de se mettre en veille (Windows, zéro dépendance)"
+license = "MIT"
+repository = "https://github.com/masira468633/sans-veille-rust"
+readme = "README.md"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
